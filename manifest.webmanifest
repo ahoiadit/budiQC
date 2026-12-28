@@ -1,0 +1,16 @@
+{
+  "name": "QC Studio – Quality Control Dokumen",
+  "short_name": "QC Studio",
+  "description": "Sanity check dan cek bahasa dokumen DOCX/PDF, dengan Excel temuan dan dokumen beranotasi.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2563EB",
+  "lang": "id",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
