@@ -3,7 +3,7 @@
 // Semua situs di satu akun github.io berbagi penyimpanan, jadi nama cache memuat alamat foldernya
 // dan yang dihapus hanya cache lama milik folder ini.
 const PREFIX = 'qc-studio:' + new URL('./', self.location).pathname + ':';
-const CACHE = PREFIX + '1.3.0-47f5ad8a';
+const CACHE = PREFIX + '1.4.0-cfd4877b';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' }))))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
