@@ -1,3 +1,4 @@
+
 # QC Studio 1.2.0
 
 Quality control dokumen DOCX dan PDF: Sanity Check (angka, argumen, sitasi) dan Cek Bahasa. Hasilnya berupa Excel temuan dan dokumen beranotasi. Aplikasi berjalan sepenuhnya di browser, tanpa server.
